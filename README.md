@@ -165,3 +165,4 @@ python export_openapi.py
 ## Important
 
 No raw SQL is used. All database operations are done through SQLModel ORM.
+"# leanstock-final" 
